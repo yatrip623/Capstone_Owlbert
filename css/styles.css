@@ -39,3 +39,18 @@ td{padding:11px 12px;border-bottom:1px solid #e5e5e5;vertical-align:middle}
 .form-control,.form-select{border-radius:2px;font-size:13px}
 .drop{border:1px dashed var(--red);padding:14px;font-size:12px;background:#fff}
 .form-check-input:checked{background-color:var(--red);border-color:var(--red)}
+
+.tw{overflow-x:auto}.tw table{min-width:560px}#scrim{display:none}#menu{line-height:1.6}
+@media(max-width:767.98px){
+ header{padding:8px 14px;gap:8px}header .mut.small{font-size:11px;text-align:right}
+ .layout{display:block}
+ #side{position:fixed;top:0;bottom:0;left:0;width:250px;z-index:1040;transform:translateX(-100%);transition:transform .2s;box-shadow:2px 0 12px #0003}
+ body.nav-open #side{transform:none}
+ body.nav-open #scrim{display:block;position:fixed;inset:0;background:#0006;z-index:1030}
+ #main{padding:22px 16px}h1{font-size:22px}
+ .row>.col-3{width:50%}.row>.col-4,.row>.col-6,.row>.col-8,.row>.col{width:100%;flex:0 0 100%}
+ .d-flex{flex-wrap:wrap}.d-flex>input.form-control{flex:1 1 100%}.w-50{width:100%!important}
+ .m.s{width:82%}.m.o .bub{max-width:100%}.chat{margin:28px 0 16px;min-height:240px}
+ [style*="width:240px"]{width:100%!important}
+ .note{max-width:100%}
+}
