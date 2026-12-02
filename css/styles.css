@@ -11,8 +11,8 @@ header{border-top:3px solid var(--red);border-bottom:1px solid var(--bd);padding
 body.adm #side a.on{background:#fff;color:var(--red);border-left:3px solid var(--red)}
 .eyebrow{font-size:10px;letter-spacing:.06em;color:#555;margin:0 0 12px 12px}
 .foot{margin-top:auto;font-size:10px;color:#666;padding:12px}
-#main{flex:1;padding:32px 40px;background:var(--bg);min-width:0}
-h1{font-size:24px;font-weight:500;margin-bottom:6px}
+#main{flex:1;padding:44px 34px;background:var(--bg);min-width:0}
+h1{font-size:28px;font-weight:500;margin-bottom:6px}
 h6{font-weight:600;margin:20px 0 8px;font-size:13px}
 .box{background:#fff;border:1px solid var(--bd);border-radius:2px}
 .btn-red{background:var(--red);color:#fff;border-radius:2px}.btn-red:hover{background:#7f1b2a;color:#fff}
@@ -21,11 +21,13 @@ h6{font-weight:600;margin:20px 0 8px;font-size:13px}
 .mic{width:64px;height:64px;border-radius:50%;background:var(--red);border:0;font-size:26px;flex:none}
 .mic.live{box-shadow:0 0 0 8px #9d223533}
 .note{background:#f4f4f4;border:1px solid var(--bd);padding:10px 14px;max-width:340px;font-size:12px}
-.chat{min-height:150px}
-.m{margin-bottom:14px}.m small{display:block;font-size:10px}
-.m.s{text-align:left;margin-left:45%}.m.s small{color:#555}.m.o small{color:var(--red)}
-.bub{background:#f1f1f1;padding:9px 12px;display:inline-block;min-width:60%}
-.m.o .bub{border:1px solid var(--bd);min-width:0;background:#f7f7f7}
+.chat{min-height:330px;margin:56px 0 28px}
+.m small{display:block;font-size:11px;font-weight:600;margin-bottom:6px}
+.m.s{margin:0 0 48px auto;width:34%}.m.s small{color:#555}
+.m.o{margin-bottom:24px}.m.o small{color:var(--red)}
+.bub{background:#eeeff0;padding:12px 14px;font-size:13.5px;line-height:1.4}
+.m.o .bub{background:none;padding:0;max-width:60%}
+.btn.live{box-shadow:0 0 0 4px #9d223544}
 .stat{padding:14px}.stat b{font-size:26px;display:block;font-weight:500}
 table{width:100%;font-size:12px;background:#fff}
 th{background:#eee;padding:9px 12px;font-weight:600;border-bottom:1px solid var(--bd)}
